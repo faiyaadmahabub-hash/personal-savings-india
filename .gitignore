@@ -1,0 +1,5 @@
+data.csv
+*.sas7bdat
+*.log
+*.lst
+__pycache__/

@@ -1,0 +1,7 @@
+Input SHA-256 bde4924ab4a0a49c5ce66918e5afa35511b49996ea502b9cdbf4b964736ad893
+Full file, n = 20,000
+Desired_Savings vs estimated savings, Pearson r = 0.9058
+Desired_Savings_Percentage vs estimated savings, Pearson r = 0.6812
+City_Tier share of variation = 4.25%
+Occupation share of variation = 0.01%
+Records with negative estimated savings 112
